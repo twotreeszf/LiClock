@@ -394,7 +394,7 @@ bool HAL::init()
     {
         pref.putUInt("size", p->size);
     }
-    refresh_partition_table();
+    //  refresh_partition_table();
     if (pref.getUInt("lastsync") == 0)
     {
         pref.putUInt("lastsync", 1);  // 上次同步时间的准确时间
